@@ -10,7 +10,7 @@ Ladda ned koden och dubbelklicka på `index.html`. Ett register följer med, så
 
 ## Så publiceras sidan
 
-`.github/workflows/uppdatera.yml` hämtar ny data varje vardag, kör testerna och publicerar sidan på GitHub Pages. Det går också att starta för hand under **Actions → Uppdatera data och publicera → Run workflow**.
+`.github/workflows/uppdatera.yml` hämtar ny data varje vardag, kontrollerar den och publicerar sidan på GitHub Pages. Klarar ny data inte kontrollen används förra dagens. När bara koden ändras publiceras sidan direkt, utan ny hämtning. Det går också att starta för hand under **Actions → Uppdatera data och publicera → Run workflow**.
 
 ## Hämta all data på egen dator
 
@@ -29,7 +29,7 @@ Skriptet hämtar hela lagregistret och hela referatregistret. Det skriver inget 
 | `js/tid.js` | Överklagandetiden, en regel per lagrum |
 | `js/app.js` | Kopplar ihop sidan med verktygen |
 | `skript/hamta_data.py` | Hämtar öppna data och skapar `data/` |
-| `tester/` | `node tester/test.js` och `python3 tester/test_hamtning.py` |
+| `tester/` | `test.js` provar reglerna mot en fast kopia av registren, `test_data.js` kontrollerar aktuell data och `test_hamtning.py` provar hämtningen |
 
 ## Designval
 

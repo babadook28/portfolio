@@ -1,7 +1,8 @@
 // Kör: node tester/test.js
+// Använder en fast kopia av registren (tester/fast), så att ny data aldrig ändrar utfallet.
 const assert = require('assert');
 global.window = globalThis;
-for (const f of ['../data/lagar.js', '../data/rattsfall.js', '../js/kallkontroll.js', '../js/tid.js']) require(f);
+for (const f of ['./fast/lagar.js', './fast/rattsfall.js', '../js/kallkontroll.js', '../js/tid.js']) require(f);
 const L = { ...LAGAR, komplett: false }, R = RATTSFALL, IDAG = '2026-12-27';
 const st = (t, l = L) => Kallkontroll.kontrollera(t, l, R, IDAG).map(x => [x.text, x.status]);
 let n = 0; const lika = (a, b, m) => { assert.deepStrictEqual(a, b, m); n++; };

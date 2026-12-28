@@ -15,16 +15,25 @@ concurrency:
 jobs:
   publicera:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - name: Hämta data
-        run: python3 skript/hamta_data.py
-        continue-on-error: true    # sidan publiceras med förra dagens data om källorna är nere
-      - name: Testa
+      - uses: actions/checkout@v5
+      - name: Testa koden
         run: node tester/test.js
+      - name: Hämta data
+        if: github.event_name != 'push'      # tar ungefär tio minuter, behövs inte när bara koden ändras
+        run: python3 skript/hamta_data.py
+        continue-on-error: true              # sidan publiceras med förra dagens data om källorna är nere
+      - name: Kontrollera data
+        run: |
+          node tester/test_data.js || {
+            echo "::warning::Ny data klarade inte kontrollen. Förra dagens data används."
+            git checkout -- data
+            node tester/test_data.js
+          }
       - name: Spara ny data
         run: |
           git config user.name "Automatisk uppdatering"
