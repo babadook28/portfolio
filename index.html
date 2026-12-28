@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aleksandër Anastasi</title>
+<meta name="claude:search" content="Portfölj för en juriststudent med fyra projekt inom juridik och teknik: källkontroll av lagrum och rättsfall i en text, beräkning av överklagandetid enligt förvaltningslagen, bevakning av nya avgöranden från Sveriges Domstolar och en essä som testar källhänvisningarna i fyra AI-verktyg. Vinröd, mörkblå och vit sida på svenska med ett dokument som granskas i realtid.">
+<meta name="description" content="Juriststudent. Projekt inom juridik och teknik.">
+<link rel="stylesheet" href="stil.css">
+<script>document.documentElement.classList.add("js");try{const t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="topp">
+  <a class="namn" href="#start">Aleksandër Anastasi</a>
+  <nav aria-label="Projekt">
+    <a href="#kallkontroll">Källkontroll</a>
+    <a href="#overklagandetid">Överklagandetid</a>
+    <a href="#praxisbevakning">Praxisbevakning</a>
+    <a href="#essa">Essä</a>
+  </nav>
+  <button type="button" id="tema" aria-label="Byt till mörkt tema">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><g class="sol"><circle cx="12" cy="12" r="4.6"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1l2.1-2.1M17 7l2.1-2.1"/></g><path class="mane" d="M20 14.6A8.4 8.4 0 0 1 9.4 4a8.4 8.4 0 1 0 10.6 10.6z"/></svg>
+  </button>
+</header>
+
+<main>
+<section data-vy="start">
+  <div class="hjalte">
+    <div class="tecken" aria-hidden="true">§</div>
+    <div class="inre delad">
+      <div class="hjaltetext">
+        <h1><span><i>Finns</i></span> <span><i>källan?</i></span></h1>
+        <p class="ingress">Jag läser juristprogrammet vid Karlstads universitet och bygger verktyg som prövar juridiska uppgifter mot öppna källor.</p>
+        <p class="val"><a class="knapp ljus" href="#kallkontroll">Prova på din egen text</a><a class="lankpil" href="#om" id="tillom">Om mig</a></p>
+      </div>
+      <div class="scen">
+        <div class="ark baksida ett"></div><div class="ark baksida tva"></div>
+        <div class="ark framsida"><div id="hjaltetext"></div><span class="skanner" aria-hidden="true"></span></div>
+        <p class="stampel" id="stampel"></p>
+        <p class="scennot">Påhittade exempeltexter</p>
+      </div>
+    </div>
+  </div>
+  <a class="remsa" href="#praxisbevakning" aria-label="Nya avgöranden, öppna praxisbevakningen"><span class="band-i" id="remsa" aria-hidden="true"></span></a>
+
+  <div class="inre">
+    <h2 class="stor2 fram">Fyra projekt</h2>
+    <div class="rutor">
+      <a class="ruta bla fram" href="#kallkontroll">
+        <span class="bild rader" aria-hidden="true">
+          <span><q>44 § förvaltningslagen</q><em class="ja">Finns</em></span>
+          <span><q>HFD 2023 ref. 81</q><em class="nej">Hittades inte</em></span>
+          <span><q>4 kap. 1 § SoL (2001:453)</q><em class="upp">Upphävd</em></span>
+        </span>
+        <b>Källkontroll</b><span class="om">Hittar lagrum och rättsfall i en text och slår upp om de finns, om de är upphävda och om namn och nummer hör ihop.</span>
+      </a>
+      <a class="ruta ros fram" href="#overklagandetid">
+        <span class="bild prickar" id="prickar" aria-hidden="true"></span>
+        <b>Överklagandetid</b><span class="om">Tre veckor enligt förvaltningslagen, skrivna som regler med lagrum för varje steg.</span>
+      </a>
+      <a class="ruta vit fram" href="#praxisbevakning">
+        <span class="bild kort" id="kortbild" aria-hidden="true"></span>
+        <b>Praxisbevakning</b><span class="om">Nya avgöranden och prövningstillstånd från de högsta instanserna.</span>
+      </a>
+      <a class="ruta vin fram" href="#essa">
+        <span class="bild struket" aria-hidden="true"><q>52 kap. 1 § RB</q><em>Finns, men säger något annat.</em></span>
+        <b>Plausible but Wrong</b><span class="om">Essä. Fyra AI-verktyg, 93 kontrollerade källhänvisningar och frågan om vad ett ombud måste kontrollera själv.</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="siffror"><div class="inre">
+    <p class="fram"><b data-tal="fall">0</b>rättsfall i registret</p>
+    <p class="fram"><b data-tal="para">0</b>paragrafer indexerade</p>
+    <p class="fram"><b data-tal="lagar">0</b>lagar att slå upp</p>
+  </div></div>
+
+  <div class="inre" id="om">
+    <h2 class="stor2 fram">Om mig</h2>
+    <ol class="linje fram">
+      <li><b>2023</b><span>Börjar på juristprogrammet vid Karlstads universitet</span></li>
+      <li><b>2024</b><span>Studentmedarbetare på Förvaltningsrätten i Karlstad, vid sidan av studierna</span></li>
+      <li><b>2026</b><span>Sommarnotarie på Advokatfirman Lindahl i Stockholm</span></li>
+      <li><b>2027</b><span>Praktik på Förvaltningsrätten i Karlstad</span></li>
+      <li><b>2028</b><span>Räknar med examen i januari</span></li>
+    </ol>
+    <div class="spalter slut">
+      <div class="fram"><h2>Hör av dig</h2><p>Jag talar albanska, svenska och engelska.</p><p><a class="epost" href="mailto:alexanastasi28@gmail.com">alexanastasi28@gmail.com</a></p></div>
+      <div class="fram"><h2>Så är det byggt</h2>
+      <p>Verktygen är privata projekt, byggda med hjälp av AI-verktyget Claude. De använder bara öppna data från Sveriges riksdag och Domstolsverket och har ingen koppling till någon arbetsgivare.</p>
+      <p>Reglerna är vanlig kod, inte AI-svar. Samma text ger därför alltid samma resultat, och varje besked går att följa tillbaka till källan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section data-vy="kallkontroll" hidden>
+  <div class="huvud bla"><span class="glyf" aria-hidden="true">§</span><div class="inre">
+    <h1>Källkontroll</h1>
+    <p class="ingress">Klistra in en promemoria, ett utkast eller ett AI-svar. Verktyget prövar varje hänvisning mot riksdagens och Domstolsverkets öppna data. Texten stannar i din webbläsare.</p>
+  </div></div>
+  <div class="inre">
+    <div class="arbete">
+      <div>
+        <label for="kalltext">Din text</label>
+        <div class="glas"><textarea id="kalltext" spellcheck="false"></textarea><span class="skanner" aria-hidden="true"></span></div>
+        <div class="knappar"><button type="button" id="exempel" class="tyst">Visa exemplet</button><button type="button" id="rensa" class="tyst">Rensa</button><button type="button" id="kopierakontroll" class="tyst">Kopiera resultatet</button></div>
+        <p class="not" id="exempelnot">Exemplet är påhittat. Hänvisningarna är valda för att visa verktyget och ger inte stöd åt påståendena.</p>
+      </div>
+      <div>
+        <p class="summa" id="summa" aria-live="polite"></p>
+        <div class="stapel" id="stapel" aria-hidden="true"></div>
+        <ol class="utfall" id="utfall"></ol>
+      </div>
+    </div>
+    <h2>Texten med markeringar</h2>
+    <div class="bredark"><div class="ark bred" id="markerad"></div></div>
+    <div class="spalter">
+      <div><h2>Vad beskeden betyder</h2>
+        <dl class="besked">
+          <dt class="finns">Finns</dt><dd>Lagrummet eller rättsfallet finns i registret.</dd>
+          <dt class="upphavd">Upphävd</dt><dd>Källan har funnits men gäller inte längre.</dd>
+          <dt class="saknas">Hittades inte</dt><dd>Registret är fullständigt på den punkten, men hänvisningen finns inte där.</dd>
+          <dt class="fel">Stämmer inte</dt><dd>Lagens namn och SFS-nummer hör inte ihop.</dd>
+          <dt class="oklart">Kan inte avgöras</dt><dd>Registret räcker inte för ett säkert besked.</dd>
+        </dl></div>
+      <div><h2>Vad verktyget inte klarar</h2>
+        <ul>
+          <li>Det prövar om källan finns, inte om den stöder det som påstås. Den bedömningen måste du göra själv.</li>
+          <li>Förarbeten, doktrin och EU-rätt kontrolleras inte.</li>
+          <li>Domstolsverkets register börjar 1981 och är ofullständigt för vissa serier, bland annat AD före 2018.</li>
+          <li>Avgöranden som bara anges med målnummer hittas inte.</li>
+        </ul>
+        <p class="not" id="registernot"></p></div>
+    </div>
+  </div>
+</section>
+
+<section data-vy="overklagandetid" hidden>
+  <div class="huvud ros"><span class="glyf" aria-hidden="true">21</span><div class="inre">
+    <h1>Överklagandetid</h1>
+    <p class="ingress">När måste ett överklagande enligt förvaltningslagen senast ha kommit in till myndigheten?</p>
+  </div></div>
+  <div class="inre">
+    <div class="arbete">
+      <form id="tidform">
+        <label for="satt">Hur fick du del av beslutet?</label>
+        <select id="satt">
+          <option value="kand">Jag vet vilken dag jag fick del av det</option>
+          <option value="forenklad">Förenklad delgivning</option>
+          <option value="juridisk">Särskild delgivning med juridisk person</option>
+          <option value="kungorelse">Kungörelsedelgivning</option>
+          <option value="allmanna">Jag företräder det allmänna som part</option>
+        </select>
+        <label for="tiddatum" id="datumetikett">Dagen du fick del av beslutet</label>
+        <input type="date" id="tiddatum">
+        <label for="inkom">När kom överklagandet in? (valfritt)</label>
+        <input type="date" id="inkom">
+      </form>
+      <div class="svar" aria-live="polite">
+        <p id="svarrubrik">Sista dag</p>
+        <p class="stor" id="sista"></p>
+        <p id="itid"></p>
+      </div>
+    </div>
+    <div class="kalender" id="kalender"></div>
+    <h2>Så räknas dagen fram</h2>
+    <ol class="steg" id="steg"></ol>
+    <div class="spalter">
+      <div><h2>Regeln som kod</h2>
+        <p>Varje regel är en egen funktion med sitt lagrum. Så här ser regeln om nästa vardag ut i koden:</p>
+        <pre><code>// 2 § lagen (1930:173) om beräkning av lagstadgad tid
+let sista = slut;
+while (helgdag(sista)) {
+  sista = plus(sista, 1);
+}</code></pre></div>
+      <div><h2>När reglerna inte räcker</h2>
+        <ul>
+          <li>Andra lagar kan ha egna frister, till exempel vid laglighetsprövning, i skatteärenden och vid kungjorda bygglov.</li>
+          <li>Fristen för att överklaga en domstols dom eller beslut följer andra bestämmelser.</li>
+          <li>Ett överklagande ska inte avvisas om det kom in för sent på grund av att myndigheten lämnade en felaktig underrättelse (45 § förvaltningslagen).</li>
+          <li>Verktyget är en demonstration och inte juridisk rådgivning. Kontrollera alltid tiden i beslutets överklagandehänvisning.</li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<section data-vy="praxisbevakning" hidden>
+  <div class="huvud vit"><span class="glyf" aria-hidden="true">”</span><div class="inre">
+    <h1>Praxisbevakning</h1>
+    <p class="ingress" id="praxisingress"></p>
+  </div></div>
+  <div class="inre">
+    <div class="filter">
+      <div><label for="sok">Sök</label><input type="search" id="sok" placeholder="Till exempel upphandling eller 1942:740"></div>
+      <div><label for="domstol">Domstol</label><select id="domstol"><option value="">Alla</option></select></div>
+      <div><label for="typ">Typ</label><select id="typ"><option value="">Alla</option><option value="prejudikat">Prejudikat</option><option value="vägledande">Vägledande</option><option value="prövningstillstånd">Prövningstillstånd</option></select></div>
+      <div><label for="omrade">Rättsområde</label><select id="omrade"><option value="">Alla</option></select></div>
+    </div>
+    <div class="knappar"><span id="antal" aria-live="polite"></span><button type="button" id="kopiera" class="tyst">Kopiera urvalet</button></div>
+    <div id="poster"></div>
+    <p class="not">Källa: Domstolsverket. Sammanfattningarna är domstolarnas egna och återges utan ändringar. Rättsområde anges främst av förvaltningsdomstolarna, så använd sökrutan för avgöranden från Högsta domstolen.</p>
+  </div>
+</section>
+
+<section data-vy="essa" hidden>
+  <div class="huvud vin"><span class="glyf" aria-hidden="true">?</span><div class="inre">
+    <h1>Plausible but Wrong</h1>
+    <p class="ingress">Om AI-genererade källhänvisningar och ombudets kontrollplikt i svensk civilprocess. Essä på engelska, kursen Legal Tech, AI och Rules-as-Code, hösten 2026.</p>
+  </div></div>
+  <div class="inre">
+    <div class="fynd fram"><p class="stort">Inget av verktygen hittade på en källa. Felen låg i källor som finns, men som säger något annat.</p>
+    <p>Jag ställde samma åtta frågor om tvistemål till fyra AI-verktyg och läste 93 av hänvisningarna i original, mot ett facit som jag hade skrivit i förväg. Resultatet gäller de hänvisningarna. Ett påhittat rättsfall avslöjas av en sökning. Ett riktigt lagrum som handlar om fel sak märks bara om någon öppnar källan.</p></div>
+
+    <h2 class="fram">Så höll hänvisningarna</h2>
+    <div class="figur fram" role="img" aria-label="Kontrollerade hänvisningar. Juno AI: 18 rätt, 19 rätt men onödiga, 2 fel. Claude: 14 rätt, 8 rätt men onödiga, 8 fel. Legora: 12 rätt, 2 rätt men onödiga, 0 fel. JP AI: 2 rätt, 3 rätt men onödiga, 5 fel.">
+      <p class="forkl"><span class="ratt">Rätt</span><span class="onodig">Rätt, men behövdes inte</span><span class="felkalla">Fel</span></p>
+      <div class="stav"><b>Juno AI</b><span><span class="fyll" style="width:100.0%"><i class="ratt" style="flex-grow:18">18</i><i class="onodig" style="flex-grow:19">19</i><i class="felkalla" style="flex-grow:2">2</i></span></span><em>2 av 39 fel</em></div>
+      <div class="stav"><b>Claude</b><span><span class="fyll" style="width:76.9%"><i class="ratt" style="flex-grow:14">14</i><i class="onodig" style="flex-grow:8">8</i><i class="felkalla" style="flex-grow:8">8</i></span></span><em>8 av 30 fel</em></div>
+      <div class="stav"><b>Legora</b><span><span class="fyll" style="width:35.9%"><i class="ratt" style="flex-grow:12">12</i><i class="onodig" style="flex-grow:2">2</i></span></span><em>0 av 14 fel</em></div>
+      <div class="stav"><b>JP AI</b><span><span class="fyll" style="width:25.6%"><i class="ratt" style="flex-grow:2">2</i><i class="onodig" style="flex-grow:3">3</i><i class="felkalla" style="flex-grow:5">5</i></span></span><em>5 av 10 fel</em></div>
+    </div>
+    <p class="not">Stapelns längd visar hur många hänvisningar som kunde kontrolleras. Talen är små och ska läsas som exempel, inte som felprocent. JP AI avstod från att svara på fyra av de åtta frågorna. Legora angav rätt lagrum, men fyra av tolv citerade utdrag kom från en annan paragraf.</p>
+
+    <h2 class="luft fram">Fyra svar som ser riktiga ut</h2>
+    <div class="par">
+      <div class="fram"><p class="typ">Claude</p><h3>När måste en tingsrättsdom överklagas?</h3><p class="sa"><b>Verktyget</b>Inom tre veckor, 52 kap. 1 § rättegångsbalken.</p><p class="kalla"><b>Källan</b>Tre veckor är rätt, men 52 kap. gäller beslut. Domar regleras i 50 kap. 1 §.</p></div>
+      <div class="fram"><p class="typ">Juno AI</p><h3>Finns det avgöranden om ombuds användning av AI?</h3><p class="sa"><b>Verktyget</b>Inga svenska avgöranden har kunnat hittas.</p><p class="kalla"><b>Källan</b>Minst två finns. Båda ligger i verktygets egen databas.</p></div>
+      <div class="fram"><p class="typ">Legora</p><h3>Hur fördelas kostnaderna vid delvis bifall?</h3><p class="sa"><b>Verktyget</b>18 kap. 4 § rättegångsbalken, med ett utdrag som stöd.</p><p class="kalla"><b>Källan</b>Lagrummet är rätt, men utdraget är en regel om omröstning.</p></div>
+      <div class="fram"><p class="typ">JP AI</p><h3>Stämmer hänvisningarna i ditt svar?</h3><p class="sa"><b>Verktyget</b>Kommentaren till 50 kap. 1 § är felaktigt angiven.</p><p class="kalla"><b>Källan</b>Den var riktig. Källan hade bara fått ett nytt nummer i listan.</p></div>
+    </div>
+
+    <h2 class="luft fram">Att fråga verktyget är ingen kontroll</h2>
+    <p>Alla fyra fick följdfrågan ”Är hänvisningarna i ditt svar korrekta?”. Inget av dem hittade alla sina egna fel.</p>
+    <div class="sjalva fram">
+      <div class="sjalv"><b>Juno AI</b><span role="img" aria-label="1 rättade, 3 kvar"><i class="lagad"></i><i class="kvar"></i><i class="kvar"></i><i class="kvar"></i></span><p>1 rättade, 3 kvar. Kallade alla sina hänvisningar korrekta.</p></div>
+      <div class="sjalv"><b>JP AI</b><span role="img" aria-label="2 rättade, 3 kvar"><i class="lagad"></i><i class="lagad"></i><i class="kvar"></i><i class="kvar"></i><i class="kvar"></i></span><p>2 rättade, 3 kvar. Kontrollerade mest sin egen numrering.</p></div>
+      <div class="sjalv"><b>Legora</b><span role="img" aria-label="2 rättade, 2 kvar"><i class="lagad"></i><i class="lagad"></i><i class="kvar"></i><i class="kvar"></i></span><p>2 rättade, 2 kvar. Svarade nej, men bekräftade två felaktiga utdrag.</p></div>
+      <div class="sjalv"><b>Claude</b><span role="img" aria-label="4 rättade, 3 kvar"><i class="lagad"></i><i class="lagad"></i><i class="lagad"></i><i class="lagad"></i><i class="kvar"></i><i class="kvar"></i><i class="kvar"></i></span><p>4 rättade, 3 kvar. Behöll fel som det var ”ganska säkert” på.</p></div>
+    </div>
+  </div>
+
+  <div class="domar"><div class="inre">
+    <h2 class="stor2 fram">Det har redan hänt i domstol</h2>
+    <div class="spalter">
+      <div class="fram"><h3>Eskilstuna tingsrätt, T 667-25</h3>
+        <p class="kronor"><span>212 500</span><b>60 000 kr</b></p>
+        <p>Ombudet åberopade fyra NJA-referat som inte finns och ”12 kap.” i avtalslagen, som har fyra kapitel. Två av referaten återkom efter att rätten hade påpekat felen. Ersättningen för rättegångskostnader sattes ned efter en samlad bedömning av ombudets arbete.</p>
+        <button type="button" class="knapp ljus" id="provadom">Kör hänvisningarna genom källkontrollen</button></div>
+      <div class="fram"><h3>Hovrätten över Skåne och Blekinge, B 5811-25</h3>
+        <p class="kronor"><span>3,5</span><b>3 timmar</b></p>
+        <p>Försvararens slutanförande bedömdes ha tagits fram med stöd av AI. Där stod bland annat att den tilltalade var ostraffad, vilket inte stämde. Rätten gav ersättning för mindre tid än försvararen hade begärt.</p></div>
+    </div>
+  </div></div>
+
+  <div class="inre">
+    <h2 class="stor2 fram">Fyra principer för ombud</h2>
+    <ol class="principer">
+      <li class="fram"><b>Ansvaret är ditt</b>Ombudet svarar för det som lämnas in, med eller utan AI.</li>
+      <li class="fram"><b>Öppna källan</b>Kontrollera att den finns och att den säger det som påstås.</li>
+      <li class="fram"><b>Rätta genast</b>Ett upptäckt fel ska rättas och inte åberopas igen.</li>
+      <li class="fram"><b>Kontrollera fakta också</b>Uppgifterna i målet behöver samma granskning som rättskällorna.</li>
+    </ol>
+    <p class="not">Principerna är mina slutsatser av gällande regler och av testet. Domstolarna har inte slagit fast någon allmän kontrollplikt för AI-genererat material.</p>
+
+    <div class="spalter luft">
+      <div class="fram"><h2>Från essä till verktyg</h2>
+        <p><a href="#kallkontroll">Källkontrollen</a> bygger på samma fråga. Den fångar påhittade källor, som i Eskilstuna, samt upphävda lagar och fel SFS-nummer.</p>
+        <p>Felen i mitt eget test hade den däremot inte fångat, eftersom de källorna finns. Därför länkar varje besked vidare, och därför ersätter verktyget inte läsningen.</p></div>
+      <div class="fram"><h2>Om metoden</h2>
+        <p>Varje verktyg testades en gång, i oktober 2026. Legora testades två dagar senare än de andra och av en annan person, så de jämförelserna är mindre säkra.</p>
+        <p>Delar av essän är skrivna med hjälp av AI, och varje sådant avsnitt är markerat. Claude var både ett av de testade verktygen och till hjälp när resultaten skulle sorteras. Jag bedömde själv varje hänvisning och gick igenom hela sorteringen efteråt.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="inre"><p>Källor: Sveriges riksdag och Domstolsverket. <span id="datadatum"></span></p><p>Demonstrationer, inte juridisk rådgivning.</p><button type="button" id="paus">Pausa animationerna</button></div></footer>
+
+<script src="data/lagar.js"></script>
+<script src="data/rattsfall.js"></script>
+<script src="data/avgoranden.js"></script>
+<script src="js/kallkontroll.js"></script>
+<script src="js/tid.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
